@@ -1,0 +1,6 @@
+npx create-react-app react-crud-users
+cd react-crud-users
+npm install bootstrap react-router-dom
+
+
+import 'bootstrap/dist/css/bootstrap.min.css';
